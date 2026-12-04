@@ -41,13 +41,16 @@ console.log(c);
 
 var x=10;
 function week01AssignmentPart2() {
-var s=11;
+
 
 if(true){ 
+    var s=11;
     let n=30;
     const o=40;
 }
 console.log(s); //S will be accessible inside the function since it is declared using var keyword.So var is called function scope variable.
+// console.log(n); // ReferenceError: n is not defined
+// console.log(o); // ReferenceError: o is not defined
 }
 console.log(x); //X will be accessible outside the function since it is declared using var keyword.So var is called global scope variable.
 

@@ -1,0 +1,38 @@
+
+//1.to execute spec.ts file, use the command below
+
+      - npx playwright test day08/csvFileRead.spec.ts
+
+  
+---------------------------------------------
+
+//2.TypeScript Setup & Execution Commands
+
+1. Open the terminal from the Project Root Directory and install the required dependencies:
+
+npm install -D typescript@5.8.3 tsx @types/node
+npm install -D typescript@5.8.3 ts-node@10.9.2 @types/node
+
+2. Verify whether TypeScript is installed successfully (Run this from the Project Root Directory):
+
+npx tsc --version
+
+Expected Output:
+Version 5.8.3
+
+3. If the tsconfig.json file is not available in your project, generate it by running the following command from the Project Root Directory:
+
+npx tsc --init
+
+4. To execute a TypeScript (.ts) file, first navigate to the folder where the TypeScript file is located, then run the following command:
+
+npx tsx filename.ts
+
+Note:
+• Installation, TypeScript version verification, and tsconfig.json generation should always be done from the Project Root Directory.
+• TypeScript files should be executed from the directory where the file is located.
+
+..................................................................
+
+
+//3.
